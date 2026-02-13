@@ -1,0 +1,6 @@
+{
+  "environment": "production",
+  "domain": "example.com",
+  "allowed_cidr": "203.0.113.0/24",
+  "smtp_server": "smtp.example.com"
+}
